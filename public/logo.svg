@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <!-- Outer circle -->
+  <circle cx="140" cy="140" r="132" fill="none" stroke="#1a3a8c" stroke-width="8"/>
+  <!-- Gold inner circle arc -->
+  <circle cx="140" cy="140" r="108" fill="none" stroke="#f5c200" stroke-width="5"/>
+  <!-- Green bottom arc text area -->
+  <path d="M 50 180 A 100 100 0 0 0 230 180" fill="#1d7a3a" opacity="0.12"/>
+
+  <!-- UMURIMO text at top (curved path) -->
+  <path id="topArc" d="M 55 120 A 95 95 0 0 1 225 120" fill="none"/>
+  <text font-family="Arial Black, Arial" font-weight="900" font-size="22" fill="#1a3a8c" letter-spacing="3">
+    <textPath href="#topArc" startOffset="10%">UMURIMO</textPath>
+  </text>
+
+  <!-- COLLECTIVE HUB LTD text at bottom (curved path) -->
+  <path id="bottomArc" d="M 52 155 A 100 100 0 0 0 228 155" fill="none"/>
+  <text font-family="Arial, sans-serif" font-weight="700" font-size="13.5" fill="#1d7a3a" letter-spacing="1.5">
+    <textPath href="#bottomArc" startOffset="8%">COLLECTIVE HUB LTD</textPath>
+  </text>
+
+  <!-- Laptop body -->
+  <rect x="88" y="118" width="60" height="40" rx="3" ry="3" fill="none" stroke="#1a3a8c" stroke-width="3.5"/>
+  <rect x="91" y="121" width="54" height="33" rx="2" fill="none" stroke="#1a3a8c" stroke-width="1.5"/>
+  <!-- Laptop base -->
+  <rect x="80" y="158" width="76" height="5" rx="2.5" fill="#1a3a8c"/>
+  <!-- WiFi icon on laptop screen -->
+  <path d="M 113 145 Q 118 138 123 145" fill="none" stroke="#1a3a8c" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 109 149 Q 118 136 127 149" fill="none" stroke="#1a3a8c" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="118" cy="148" r="2.5" fill="#1a3a8c"/>
+
+  <!-- Phone/tablet -->
+  <rect x="158" y="120" width="28" height="42" rx="4" ry="4" fill="none" stroke="#1d7a3a" stroke-width="3.5"/>
+  <rect x="161" y="124" width="22" height="31" rx="1.5" fill="none" stroke="#1d7a3a" stroke-width="1"/>
+  <circle cx="172" cy="159" r="2.5" fill="#1d7a3a"/>
+
+  <!-- Gold decorative bolts left -->
+  <text x="58" y="148" font-size="18" fill="#f5c200">⚡</text>
+  <!-- Gold decorative bolts right -->
+  <text x="205" y="148" font-size="18" fill="#f5c200">⚡</text>
+</svg>

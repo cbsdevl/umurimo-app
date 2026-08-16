@@ -1,0 +1,31 @@
+.level-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  border: 1px solid var(--level-color, #6366f1);
+  color: var(--level-color, #6366f1);
+  background: color-mix(in srgb, var(--level-color, #6366f1) 12%, transparent);
+  white-space: nowrap;
+}
+
+.level-badge--sm { font-size: 11px; padding: 2px 8px; }
+.level-badge--md { font-size: 12px; }
+.level-badge--lg { font-size: 14px; padding: 6px 14px; }
+
+.level-badge__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--level-color, #6366f1);
+  box-shadow: 0 0 6px var(--level-color, #6366f1);
+  animation: pulse-dot 2s infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(0.8); }
+}
